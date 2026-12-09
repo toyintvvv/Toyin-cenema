@@ -1,0 +1,15 @@
+TOYIN CENEMA — PTERODACTYL NODE.JS
+
+1. Upload/extract ZIP into your Pterodactyl server root.
+2. Use Node.js 18+ egg.
+3. Set BOT_TOKEN, OWNER_ID and TMDB_API_KEY.
+4. Startup command: npm install --omit=dev && npm start
+5. Confirm package.json and main.js are in /home/container (server root).
+6. Check Console for: [TOYIN CENEMA] Telegram bot running on Node.js polling.
+
+Do not use Render deployment for this package. Do not commit .env or secrets to GitHub.
+
+Movie watch/download links:
+- WATCH opens an external embed page.
+- DOWNLOAD opens the YTS torrent file/magnet link returned for the matching movie.
+- Torrent links require a torrent client; they are not direct MP4 downloads.
